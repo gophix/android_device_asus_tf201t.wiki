@@ -6,6 +6,8 @@ The [TF201](https://en.wikipedia.org/wiki/Asus_Eee_Pad_Transformer_Prime) is a d
 
 To start different OSs a bootloader like multirom is needed.
 
+It would be nice use this old device for many more years. Because the hardware is still good enough for normay day use.
+
 ## Start developing ##
 
 ### Building Multirom for TF201 ###
@@ -55,5 +57,3 @@ One main disadvantage is the old tegra3 driver ([cardhu](https://developer.nvidi
 > X11 ABI 5, 6, 7, 8, 10, 11, 12, 13, and 14
 
 Ubuntu 14.04 LTS Xorg-Xserver needs ABI-version 15. And because it is a firmware-blob there is no chance to build it from source and modify it to match newer X11-ABI. Another possibility to get graphics support would be **open-tegra**, which seems to be a callenge at the moment. I haven't found any reports to have it running on this device.
-
-I would like to use that old device for some more years. And try to keep alive. I hope you will do that too and help.
