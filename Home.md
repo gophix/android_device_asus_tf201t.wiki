@@ -6,9 +6,11 @@ The [TF201](https://en.wikipedia.org/wiki/Asus_Eee_Pad_Transformer_Prime) is a d
 
 To start different OSs a bootloader like multirom is needed.
 
-It would be nice use this old device for many more years. Because the hardware is still good enough for normay day use.
+It would be nice to use this old device for many more years, because the hardware is still good enough for normal day use. If you are interested in developing for it, it's relatively save with APX activated. Up to now I was always able to bring it up again. 
 
 ## Start developing ##
+
+To build multirom some repositories from onmi and aosp sources are used. In addition sources for [grimlock](https://github.com/Hardslog/grimlock_kernel_asus_tegra3_unified/tree/lp5.1-lite) kernel and this repositories device tree for TF201 are used to build multirom and TWRP-multirom.
 
 ### Building Multirom for TF201 ###
 
@@ -35,7 +37,7 @@ Use fastboot to flash recovery.img. Fastboot is safer than nvflash for flashing 
 ### Make device bricksafe before flashing images/ roms/ blobs ###
 
 If you have this device just laying around and are interested in developing for Linux / Android you could start to make your device *more save* against hard-bricks and install [NvFlash](http://www.androidroot.mobi/pages/guides/tegra3-guide-nvflash/).
-NvFlash allows you to access the device via [APX-mode](http://forum.xda-developers.com/wiki/APX_mode). This means that if you brick your device in ways like destroying partition layout, you will be able to repartition, reformat, and flash partition blobs from another PC.
+NvFlash allows you to access the device via [APX-mode](http://forum.xda-developers.com/wiki/APX_mode). This means that if you brick your device in ways like destroying partition layout, you will be able to repartition, reformat, and flash partition blobs from another PC, to restore it.
 
 At least you will need 
 * blob.bin (with single device-specific key)
