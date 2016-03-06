@@ -10,12 +10,25 @@ To start different OSs a bootloader like multirom is needed.
 
 ### Building Multirom for TF201 ###
 
-1. Set up build environment (compiler for arm, etc.). You will find various instructions ins the web, here are two of them [omni](http://docs.omnirom.org/Setting_Up_A_Compile_Environment), [CM](https://wiki.cyanogenmod.org/w/Development).
+#### 1. Set up build environment (compiler for arm, etc.)####
+There are various instructions in the web, here are two of them [omni](http://docs.omnirom.org/Setting_Up_A_Compile_Environment), [CM](https://wiki.cyanogenmod.org/w/Development).
 
-3. Get sources, configure and build.
-Use this manifest.xml in conjunction with the repo tool and download all sources needed to build multirom with this device tree and sources from aosp and omni.
+#### 2. Get sources, configure and build ####
+Use this [manifest.xml](https://github.com/gophix/android_device_asus_tf201t/blob/master/additional/manifest/manifest.xml) in conjunction with the repo tool and download all sources needed to build multirom with this device tree and sources from aosp and omni-5.1.
 
-3. Test it on the device. Use fastboot to flash blobs.
+Get repository tool Copy the manifest.xml to your source tree directroy `.repo/Manifest.xml`
+
+```
+$ repo sync
+$ . build/envsetup.sh
+$ lunch mrom_tf201t-userdebug
+$ make recoveryimage
+$ make multirom_zip
+```
+Use `-j<N>` to build with N threads and maybe `showcommands`
+
+#### 3. Test it on the device ####
+Use fastboot to flash recovery.img. Fastboot is safer than nvflash for flashing images.
 
 ### Make device bricksafe before flashing images/ roms/ blobs ###
 
