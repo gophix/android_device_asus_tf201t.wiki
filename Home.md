@@ -2,11 +2,17 @@
 
 Welcome to the android_device_asus_tf201t wiki. This is another device tree for tf201, which is used to build [multirom](https://github.com/Tasssadar/multirom/wiki) and [TWRP](https://twrp.me/about/)-multirom.
 
+There is an [XDA thread](http://forum.xda-developers.com/transformer-prime/development/mod-multirom-v33-unofficial-t3324283) where ready build versions can be downloaded and a lot of space for discussions is.
+
 The [TF201](https://en.wikipedia.org/wiki/Asus_Eee_Pad_Transformer_Prime) is a device released by Asus in December 2011. It has a keyboard dock with an additional battery and is  a nice device to use Xubuntu, Lubuntu or Bhodi. These are linux desktop OSs which use a small amount of system resources. Other touchable OSs like [Sailfish OS](https://wiki.merproject.org/wiki/Sailfish) build with [Mer/libhyris](https://wiki.merproject.org/wiki/Adaptations) and Ubuntu touch will be able to run on that device. And obviously Android could be used.
 
 To start different OSs a bootloader like multirom is needed.
 
-It would be nice to use this old device for many more years, because the hardware is still good enough for normal day use. If you are interested in developing for it, it's relatively save with APX activated. Up to now I was always able to bring it up again. 
+It would be nice to use this old device for many more years, because the hardware is still good enough for normal day use. If you are interested in developing for it, it's relatively save with APX activated. Up to now I was always able to bring it up again.
+
+**Known Issues**
+
+Touch does not work in multirom - use volume rockers insead.
 
 ## Start developing ##
 
